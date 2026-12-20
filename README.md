@@ -1,0 +1,2 @@
+# Simula-o-de-Ataques-de-For-a-Bruta-e-Password-Spraying-com-Medusa
+Este repositório documenta a resolução do desafio prático de Cibersegurança da DIO, realizado em um ambiente de laboratório totalmente controlado e isolado. O objetivo é demonstrar a execução de ataques de força bruta (FTP e formulário Web/DVWA), enumeração SMB e password spraying, bem como propor medidas de mitigação eficazes para cada cenário.
